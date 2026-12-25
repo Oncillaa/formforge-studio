@@ -1,10 +1,11 @@
+![FormForge Studio — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # FormForge Studio · Конструктор форм
 
 **[Открыть приложение онлайн →](https://oncillaa.github.io/apps/formforge-studio/)** · [Скачать](https://github.com/Oncillaa/formforge-studio/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [English README](./README.md) · [Запуск](#запуск) · [Лицензия MIT](./LICENSE)
 
-![Оригинальная обложка FormForge Studio](./assets/cover.svg)
 
 **Соберите макет формы до разработки сервера.** Расставьте поля, настройте обязательность и ограничения, проверьте заполнение и поделитесь результатом. Это локальная дизайн-студия, а не сервис анкет, заявок или сбора персональных данных.
 

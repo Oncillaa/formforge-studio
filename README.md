@@ -1,10 +1,11 @@
+![FormForge Studio — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 # FormForge Studio
 
 **[Open the app online →](https://oncillaa.github.io/apps/formforge-studio/)** · [Downloads](https://github.com/Oncillaa/formforge-studio/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 [Русский README](./README.ru.md) · [Getting started](#getting-started) · [MIT](./LICENSE)
 
-![FormForge Studio — original project cover](./assets/cover.svg)
 
 **A visual drafting desk for forms.** Arrange the questions, configure the fields, try the validation, and share the mockup before building any backend. FormForge is deliberately **not a survey service or response collector**. It has no submission endpoint and never stores answers typed into the preview.
 
