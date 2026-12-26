@@ -1,4 +1,4 @@
-![FormForge Studio — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![FormForge Studio · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # FormForge Studio · Конструктор форм
 
